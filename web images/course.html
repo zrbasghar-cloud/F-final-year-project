@@ -1,0 +1,96 @@
+
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>University website Design</title>
+        <link rel="stylesheet" href="style.css">
+        <!-- ...existing code... -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- ...existing code... -->">
+    </head>
+    <body>
+        <section class="sub-header">
+            <nav>
+                <a href="index.html"><img src="eduford_img/logo.png"></a>
+                <div class="nav-links" id="nav-links">
+                    <i class="fa fa-times" onclick="hidemenu()"></i>
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </div>
+                <i class="fa fa-bars" onclick="showmenu()"></i>
+            </nav>
+            <h1>Our Courses</h1>
+        </section>
+        <!--------Couses---------->
+    <section class="course">
+            <h1>Course We Offer</h1>
+            <p>Lorem ipsum dolorm ipsum dolor sit amet, consectetur adipiscing elit</p>
+            <div class="row">
+                <div class="course-col">
+                    <h3>Intermadiate</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor temporibus voluptatibus voluptatem natus architecto. Illum adipisci quasi minima veritatis, vel quo vitae omnis, veniam minus corporis facere asperiores ducimus soluta?</p>
+                </div>
+                <div class="course-col">
+                    <h3>Degree</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor temporibus voluptatibus voluptatem natus architecto. Illum adipisci quasi minima veritatis, vel quo vitae omnis, veniam minus corporis facere asperiores ducimus soluta?</p>
+                </div>
+                <div class="course-col">
+                    <h3>Post graduation</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor temporibus voluptatibus voluptatem natus architecto. Illum adipisci quasi minima veritatis, vel quo vitae omnis, veniam minus corporis facere asperiores ducimus soluta?</p>
+                </div>
+            </div>
+        </section>
+
+        <!-------facilities--------->
+        <section class="facilities">
+            <h1>Our Facilities</h1>
+            <p>Lorem ipsum dolorm ipsum dolor sit amet, consectetur adipiscing elit</p>
+            <div class="row">
+                <div class="facilities-col">
+                    <img src="eduford_img/library.png">
+                    <h3>World Class Library</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, nemo iure. Cupiditate commodi architecto odio unde, delectus nesciunt voluptatibus ducimus autem nulla eligendi quasi! Dicta natus dolorum molestiae incidunt explicabo!</p>
+                </div>
+                <div class="facilities-col">
+                    <img src="eduford_img/basketball.png">
+                    <h3>Largest Play Ground</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, nemo iure. Cupiditate commodi architecto odio unde, delectus nesciunt voluptatibus ducimus autem nulla eligendi quasi! Dicta natus dolorum molestiae incidunt explicabo!</p>
+                </div>
+                <div class="facilities-col">
+                    <img src="eduford_img/cafeteria.png">
+                    <h3>Tasty & Healdy Food</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, nemo iure. Cupiditate commodi architecto odio unde, delectus nesciunt voluptatibus ducimus autem nulla eligendi quasi! Dicta natus dolorum molestiae incidunt explicabo!</p>
+                </div>
+            </div>
+        </section>
+
+    <!----------------footer------------------>
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cumque eveniet consequatur, consectetur soluta necessitatibus<br>sapiente asperiores atque iusto earum aliquid? Temporibus, atque. Beatae nisi labore dolorum, commodi modi numquam enim.</p>
+        <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+        </div>
+        <p>Made With<i class="fa-regular fa-heart"></i>By Zaryab Rajput</p>
+    </section>
+        <!-----javaScript for toggle menu\---->
+        <script>
+            var navLinks = document.getElementById("nav-links");
+            function showmenu(){
+                navLinks.style.right = '0';
+            }
+            function showmenu(){
+                navLinks.style.right = '-200';
+            }
+        </script>
+    </body>
+</html> 
